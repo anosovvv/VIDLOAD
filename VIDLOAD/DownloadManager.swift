@@ -331,6 +331,7 @@ final class DownloadManager: ObservableObject {
 
         var arguments = [
             "--ignore-config",
+            "--no-colors",
             "--newline",
             "--no-playlist",
             "--progress-delta", "0.25",
@@ -492,6 +493,12 @@ final class DownloadManager: ObservableObject {
             statusMessage = language.text(
                 "Ошибка: macOS не разрешила VIDLOAD доступ к cookie Safari. Включите «Полный доступ к диску» для VIDLOAD и перезапустите приложение.",
                 "Error: macOS did not allow VIDLOAD to access Safari cookies. Enable Full Disk Access for VIDLOAD and restart the app."
+            )
+        } else if logLines.joined(separator: " ").localizedCaseInsensitiveContains("challenge solving failed") {
+            stage = .idle
+            statusMessage = language.text(
+                "Ошибка: загрузчик не смог обработать проверку YouTube. Установите свежую версию VIDLOAD со страницы релизов GitHub.",
+                "Error: the downloader could not process YouTube's challenge. Install the latest VIDLOAD from GitHub Releases."
             )
         } else if !usesSafariCookiesForCurrentDownload && logLines.joined(separator: " ").localizedCaseInsensitiveContains("rate-limit") {
             stage = .idle

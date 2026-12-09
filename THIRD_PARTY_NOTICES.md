@@ -1,10 +1,10 @@
 # Third-party notices
 
-VIDLOAD 1.0.0 includes the following unmodified command-line components as separate processes. They are not linked into the VIDLOAD executable.
+VIDLOAD 1.1.2 includes the following unmodified command-line components as separate processes. They are not linked into the VIDLOAD executable.
 
 ## yt-dlp
 
-- Version: 2026.10.26
+- Version: 2026.12.06
 - Source and releases: https://github.com/yt-dlp/yt-dlp
 - License: The Unlicense
 

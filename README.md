@@ -9,13 +9,14 @@ application. Homebrew and Terminal setup are not required.
 
 ### Install or update
 
-1. Download `VIDLOAD-1.1.1-macOS.zip` from [Releases](../../releases/latest).
+1. Download `VIDLOAD-1.1.2-macOS.zip` from [Releases](../../releases/latest).
 2. Quit VIDLOAD, unzip the download, and move `VIDLOAD.app` to Applications,
    replacing the previous version if installed.
 3. Open VIDLOAD from Finder or Spotlight. Requires macOS 14 or later, Intel or Apple Silicon.
 
-Version 1.1.1 fixes YouTube JavaScript challenge failures, updates yt-dlp to
-2026.10.26, and bundles Deno 2.9.8 for both Mac architectures.
+Version 1.1.2 updates yt-dlp to 2026.12.06 to fix YouTube player JavaScript
+challenges. Deno 2.9.8 is bundled for both Mac architectures. If challenge
+processing fails again, the app now shows a clear update message.
 The app has no Developer ID signature and is not notarized, so macOS may
 ask you to approve it in System Settings → Privacy & Security.
 
@@ -34,6 +35,12 @@ VIDLOAD не поддерживает приватные материалы, DRM
 3. Запустите приложение через Finder или Spotlight.
 
 Homebrew, `yt-dlp` и FFmpeg устанавливать отдельно **не нужно**: нужные версии уже находятся внутри `VIDLOAD.app`.
+
+## Что нового в 1.1.2
+
+- yt-dlp обновлён до 2026.12.06: исправлена обработка текущего плеера YouTube;
+- для ошибки проверки YouTube добавлено понятное сообщение вместо общего «код 1»;
+- отключены управляющие коды цвета в сообщениях загрузчика.
 
 ## Что нового в 1.1.1
 
